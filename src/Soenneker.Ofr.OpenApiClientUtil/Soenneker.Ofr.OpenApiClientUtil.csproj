@@ -45,8 +45,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Ofr.HttpClients" Version="11.0.1" />
-        <PackageReference Include="Soenneker.Ofr.OpenApiClient" Version="11.0.1" />
+        <PackageReference Include="Soenneker.Ofr.HttpClients" Version="11.0.2" />
+        <PackageReference Include="Soenneker.Ofr.OpenApiClient" Version="11.0.2" />
         <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.933" />
     </ItemGroup>
     <ItemGroup><InternalsVisibleTo Include="Soenneker.Ofr.OpenApiClientUtil.Tests" /></ItemGroup>
